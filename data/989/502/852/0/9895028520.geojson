@@ -9,6 +9,18 @@
     "geom:bbox":"114.23333,22.33333,114.23333,22.33333",
     "geom:latitude":22.33333,
     "geom:longitude":114.23333,
+    "gn:admin1_code":"KWT",
+    "gn:asciiname":"Pak Kung Au",
+    "gn:country_code":"HK",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1819176,
+    "gn:latitude":22.33333,
+    "gn:longitude":114.23333,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Pak Kung Au",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671813 (Sai Kung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1819176: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1819176"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028520,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Pak Kung Au",
     "wof:parent_id":85671813,
     "wof:placetype":"locality",

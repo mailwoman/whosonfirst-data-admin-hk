@@ -9,6 +9,18 @@
     "geom:bbox":"114.24456,22.28951,114.24456,22.28951",
     "geom:latitude":22.28951,
     "geom:longitude":114.24456,
+    "gn:admin1_code":"KKT",
+    "gn:asciiname":"Lei Yue Mun",
+    "gn:country_code":"HK",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1819524,
+    "gn:latitude":22.28951,
+    "gn:longitude":114.24456,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Lei Yue Mun",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671813 (Sai Kung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1819524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1819524"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028536,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Lei Yue Mun",
     "wof:parent_id":85671813,
     "wof:placetype":"locality",

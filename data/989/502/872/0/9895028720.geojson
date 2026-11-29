@@ -9,7 +9,19 @@
     "geom:bbox":"114.20338,22.3302,114.20338,22.3302",
     "geom:latitude":22.3302,
     "geom:longitude":114.20338,
+    "gn:admin1_code":"KKC",
+    "gn:asciiname":"Tak Long Estate",
+    "gn:country_code":"HK",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719848,
+    "gn:latitude":22.3302,
+    "gn:longitude":114.20338,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Tak Long Estate",
     "gn:population":18720,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671797 (Kowloon City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719848: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719848"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028720,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Tak Long Estate",
     "wof:parent_id":85671797,
     "wof:placetype":"locality",

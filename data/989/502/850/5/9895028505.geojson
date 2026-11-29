@@ -9,6 +9,18 @@
     "geom:bbox":"114.20198,22.34071,114.20198,22.34071",
     "geom:latitude":22.34071,
     "geom:longitude":114.20198,
+    "gn:admin1_code":"KWT",
+    "gn:asciiname":"Sheung Yuen Leng",
+    "gn:country_code":"HK",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1818825,
+    "gn:latitude":22.34071,
+    "gn:longitude":114.20198,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Sheung Yuen Leng",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671805 (Wong Tai Sin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1818825: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1818825"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028505,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Sheung Yuen Leng",
     "wof:parent_id":85671805,
     "wof:placetype":"locality",

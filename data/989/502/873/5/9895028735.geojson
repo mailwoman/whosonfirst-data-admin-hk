@@ -9,7 +9,19 @@
     "geom:bbox":"114.20865,22.34278,114.20865,22.34278",
     "geom:latitude":22.34278,
     "geom:longitude":114.20865,
+    "gn:admin1_code":"KWT",
+    "gn:asciiname":"Fu Shan Estate",
+    "gn:country_code":"HK",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746536,
+    "gn:latitude":22.34278,
+    "gn:longitude":114.20865,
+    "gn:modification_date":"2024-02-19",
+    "gn:name":"Fu Shan Estate",
     "gn:population":5572,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671805 (Wong Tai Sin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746536"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028735,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Fu Shan Estate",
     "wof:parent_id":85671805,
     "wof:placetype":"locality",

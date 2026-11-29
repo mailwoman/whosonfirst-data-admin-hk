@@ -9,7 +9,19 @@
     "geom:bbox":"114.21631,22.2841,114.21631,22.2841",
     "geom:latitude":22.2841,
     "geom:longitude":114.21631,
+    "gn:admin1_code":"HEA",
+    "gn:asciiname":"Tai Koo",
+    "gn:country_code":"HK",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":10170102,
+    "gn:latitude":22.2841,
+    "gn:longitude":114.21631,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Tai Koo",
     "gn:population":35373,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671785 (Eastern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 10170102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/10170102"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028557,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Tai Koo",
     "wof:parent_id":85671785,
     "wof:placetype":"locality",

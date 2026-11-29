@@ -9,6 +9,18 @@
     "geom:bbox":"114.2,22.35,114.2,22.35",
     "geom:latitude":22.35,
     "geom:longitude":114.2,
+    "gn:admin1_code":"KWT",
+    "gn:asciiname":"Tai Hom Village",
+    "gn:country_code":"HK",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1818729,
+    "gn:latitude":22.35,
+    "gn:longitude":114.2,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Tai Hom Village",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671805 (Wong Tai Sin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1818729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1818729"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028499,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Tai Hom Village",
     "wof:parent_id":85671805,
     "wof:placetype":"locality",

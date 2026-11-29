@@ -9,7 +9,19 @@
     "geom:bbox":"114.15757,22.24052,114.15757,22.24052",
     "geom:latitude":22.24052,
     "geom:longitude":114.15757,
+    "gn:admin1_code":"HSO",
+    "gn:asciiname":"Lei Tung",
+    "gn:country_code":"HK",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640693,
+    "gn:latitude":22.24052,
+    "gn:longitude":114.15757,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Lei Tung",
     "gn:population":26350,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671789 (Southern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640693"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028572,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Lei Tung",
     "wof:parent_id":85671789,
     "wof:placetype":"locality",

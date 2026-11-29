@@ -9,6 +9,18 @@
     "geom:bbox":"114.1041,22.37557,114.1041,22.37557",
     "geom:latitude":22.37557,
     "geom:longitude":114.1041,
+    "gn:admin1_code":"NTW",
+    "gn:asciiname":"Chai Wan Kok",
+    "gn:country_code":"HK",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1820001,
+    "gn:latitude":22.37557,
+    "gn:longitude":114.1041,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Chai Wan Kok",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671827 (Tsuen Wan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1820001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1820001"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028555,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Chai Wan Kok",
     "wof:parent_id":85671827,
     "wof:placetype":"locality",

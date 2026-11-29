@@ -9,6 +9,18 @@
     "geom:bbox":"113.97472,22.39028,113.97472,22.39028",
     "geom:latitude":22.39028,
     "geom:longitude":113.97472,
+    "gn:admin1_code":"NTM",
+    "gn:asciiname":"Fong Pin Sho",
+    "gn:country_code":"HK",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1819858,
+    "gn:latitude":22.39028,
+    "gn:longitude":113.97472,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Fong Pin Sho",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671831 (Tuen Mun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1819858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1819858"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028548,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Fong Pin Sho",
     "wof:parent_id":85671831,
     "wof:placetype":"locality",

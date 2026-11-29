@@ -9,7 +9,19 @@
     "geom:bbox":"114.19515,22.34981,114.19515,22.34981",
     "geom:latitude":22.34981,
     "geom:longitude":114.19515,
+    "gn:admin1_code":"KWT",
+    "gn:asciiname":"Sha Tin Pass Estate",
+    "gn:country_code":"HK",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746522,
+    "gn:latitude":22.34981,
+    "gn:longitude":114.19515,
+    "gn:modification_date":"2024-02-19",
+    "gn:name":"Sha Tin Pass Estate",
     "gn:population":3063,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671805 (Wong Tai Sin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746522"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028726,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Sha Tin Pass Estate",
     "wof:parent_id":85671805,
     "wof:placetype":"locality",

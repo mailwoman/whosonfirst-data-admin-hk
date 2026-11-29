@@ -9,7 +9,19 @@
     "geom:bbox":"113.98815,22.43163,113.98815,22.43163",
     "geom:latitude":22.43163,
     "geom:longitude":113.98815,
+    "gn:admin1_code":"NYL",
+    "gn:asciiname":"Hung Shui Kiu",
+    "gn:country_code":"HK",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640694,
+    "gn:latitude":22.43163,
+    "gn:longitude":113.98815,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Hung Shui Kiu",
     "gn:population":11851,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671833 (Yuen Long), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640694"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028573,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Hung Shui Kiu",
     "wof:parent_id":85671833,
     "wof:placetype":"locality",

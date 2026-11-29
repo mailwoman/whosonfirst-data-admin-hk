@@ -9,7 +9,19 @@
     "geom:bbox":"114.19071,22.30719,114.19071,22.30719",
     "geom:latitude":22.30719,
     "geom:longitude":114.19071,
+    "gn:admin1_code":"KKC",
+    "gn:asciiname":"Laguna Verde",
+    "gn:country_code":"HK",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719440,
+    "gn:latitude":22.30719,
+    "gn:longitude":114.19071,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Laguna Verde",
     "gn:population":18091,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671797 (Kowloon City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719440"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028596,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Laguna Verde",
     "wof:parent_id":85671797,
     "wof:placetype":"locality",

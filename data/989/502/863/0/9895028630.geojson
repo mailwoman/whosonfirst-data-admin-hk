@@ -9,7 +9,19 @@
     "geom:bbox":"114.15548,22.32928,114.15548,22.32928",
     "geom:latitude":22.32928,
     "geom:longitude":114.15548,
+    "gn:admin1_code":"KSS",
+    "gn:asciiname":"Wing Cheong Estate",
+    "gn:country_code":"HK",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719575,
+    "gn:latitude":22.32928,
+    "gn:longitude":114.15548,
+    "gn:modification_date":"2024-01-30",
+    "gn:name":"Wing Cheong Estate",
     "gn:population":3620,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671799 (Sham Shui Po), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719575"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028630,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Wing Cheong Estate",
     "wof:parent_id":85671799,
     "wof:placetype":"locality",
