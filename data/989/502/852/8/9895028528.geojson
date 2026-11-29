@@ -9,6 +9,18 @@
     "geom:bbox":"114.03333,22.2,114.03333,22.2",
     "geom:latitude":22.2,
     "geom:longitude":114.03333,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Ma Yin Tung Pai Chong",
+    "gn:country_code":"HK",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1819365,
+    "gn:latitude":22.2,
+    "gn:longitude":114.03333,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Ma Yin Tung Pai Chong",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671847 (Islands), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1819365: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1819365"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028528,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Ma Yin Tung Pai Chong",
     "wof:parent_id":85671847,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"114.18616,22.3163,114.18616,22.3163",
     "geom:latitude":22.3163,
     "geom:longitude":114.18616,
+    "gn:admin1_code":"KKC",
+    "gn:asciiname":"Lok Man Sun Chuen",
+    "gn:country_code":"HK",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719849,
+    "gn:latitude":22.3163,
+    "gn:longitude":114.18616,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Lok Man Sun Chuen",
     "gn:population":8696,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671797 (Kowloon City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719849"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028721,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Lok Man Sun Chuen",
     "wof:parent_id":85671797,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"114.17927,22.31543,114.17927,22.31543",
     "geom:latitude":22.31543,
     "geom:longitude":114.17927,
+    "gn:admin1_code":"KKC",
+    "gn:asciiname":"Chun Man Court",
+    "gn:country_code":"HK",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719824,
+    "gn:latitude":22.31543,
+    "gn:longitude":114.17927,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Chun Man Court",
     "gn:population":4929,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671797 (Kowloon City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719824"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028705,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Chun Man Court",
     "wof:parent_id":85671797,
     "wof:placetype":"locality",

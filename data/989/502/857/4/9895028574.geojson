@@ -9,7 +9,19 @@
     "geom:bbox":"114.19584,22.37558,114.19584,22.37558",
     "geom:latitude":22.37558,
     "geom:longitude":114.19584,
+    "gn:admin1_code":"NST",
+    "gn:asciiname":"Pok Hong",
+    "gn:country_code":"HK",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687141,
+    "gn:latitude":22.37558,
+    "gn:longitude":114.19584,
+    "gn:modification_date":"2023-12-19",
+    "gn:name":"Pok Hong",
     "gn:population":15817,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671817 (Sha Tin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687141"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028574,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Pok Hong",
     "wof:parent_id":85671817,
     "wof:placetype":"locality",

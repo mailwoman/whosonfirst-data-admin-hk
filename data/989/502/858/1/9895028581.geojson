@@ -9,7 +9,19 @@
     "geom:bbox":"114.15736,22.31939,114.15736,22.31939",
     "geom:latitude":22.31939,
     "geom:longitude":114.15736,
+    "gn:admin1_code":"KYT",
+    "gn:asciiname":"Olympic",
+    "gn:country_code":"HK",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12689056,
+    "gn:latitude":22.31939,
+    "gn:longitude":114.15736,
+    "gn:modification_date":"2024-01-02",
+    "gn:name":"Olympic",
     "gn:population":19373,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671791 (Yau Tsim Mong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12689056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12689056"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028581,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Olympic",
     "wof:parent_id":85671791,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"114.15616,22.33633,114.15616,22.33633",
     "geom:latitude":22.33633,
     "geom:longitude":114.15616,
+    "gn:admin1_code":"KSS",
+    "gn:asciiname":"Un Chau Estate",
+    "gn:country_code":"HK",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719552,
+    "gn:latitude":22.33633,
+    "gn:longitude":114.15616,
+    "gn:modification_date":"2024-01-30",
+    "gn:name":"Un Chau Estate",
     "gn:population":18670,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671799 (Sham Shui Po), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719552: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719552"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028611,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Un Chau Estate",
     "wof:parent_id":85671799,
     "wof:placetype":"locality",

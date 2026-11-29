@@ -9,7 +9,19 @@
     "geom:bbox":"114.16295,22.3163,114.16295,22.3163",
     "geom:latitude":22.3163,
     "geom:longitude":114.16295,
+    "gn:admin1_code":"KYT",
+    "gn:asciiname":"Park Avenue",
+    "gn:country_code":"HK",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719805,
+    "gn:latitude":22.3163,
+    "gn:longitude":114.16295,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Park Avenue",
     "gn:population":4651,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671791 (Yau Tsim Mong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719805: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719805"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028692,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Park Avenue",
     "wof:parent_id":85671791,
     "wof:placetype":"locality",

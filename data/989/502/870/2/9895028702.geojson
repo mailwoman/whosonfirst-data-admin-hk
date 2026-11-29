@@ -9,7 +9,19 @@
     "geom:bbox":"114.18452,22.30469,114.18452,22.30469",
     "geom:latitude":22.30469,
     "geom:longitude":114.18452,
+    "gn:admin1_code":"KKC",
+    "gn:asciiname":"Royal Peninsula",
+    "gn:country_code":"HK",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719819,
+    "gn:latitude":22.30469,
+    "gn:longitude":114.18452,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Royal Peninsula",
     "gn:population":4396,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671797 (Kowloon City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719819: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719819"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028702,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Royal Peninsula",
     "wof:parent_id":85671797,
     "wof:placetype":"locality",

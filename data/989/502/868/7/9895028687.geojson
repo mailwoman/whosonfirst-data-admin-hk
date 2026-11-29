@@ -9,7 +9,19 @@
     "geom:bbox":"114.15678,22.2498,114.15678,22.2498",
     "geom:latitude":22.2498,
     "geom:longitude":114.15678,
+    "gn:admin1_code":"HSO",
+    "gn:asciiname":"Yue Fai Court",
+    "gn:country_code":"HK",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719799,
+    "gn:latitude":22.2498,
+    "gn:longitude":114.15678,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Yue Fai Court",
     "gn:population":3025,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671789 (Southern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719799: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719799"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028687,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Yue Fai Court",
     "wof:parent_id":85671789,
     "wof:placetype":"locality",

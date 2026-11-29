@@ -9,7 +9,19 @@
     "geom:bbox":"114.2221,22.28274,114.2221,22.28274",
     "geom:latitude":22.28274,
     "geom:longitude":114.2221,
+    "gn:admin1_code":"HEA",
+    "gn:asciiname":"Tai On Lau",
+    "gn:country_code":"HK",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719590,
+    "gn:latitude":22.28274,
+    "gn:longitude":114.2221,
+    "gn:modification_date":"2024-01-30",
+    "gn:name":"Tai On Lau",
     "gn:population":4561,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671785 (Eastern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719590: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719590"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028642,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Tai On Lau",
     "wof:parent_id":85671785,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"114.18515,22.28189,114.18515,22.28189",
     "geom:latitude":22.28189,
     "geom:longitude":114.18515,
+    "gn:admin1_code":"HEA",
+    "gn:asciiname":"Causeway Bay",
+    "gn:country_code":"HK",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1818428,
+    "gn:latitude":22.28189,
+    "gn:longitude":114.18515,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Causeway Bay",
     "gn:population":12777,
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671779 (Wan Chai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1818428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1818428"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028491,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Causeway Bay",
     "wof:parent_id":85671779,
     "wof:placetype":"locality",

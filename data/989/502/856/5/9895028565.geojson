@@ -9,6 +9,18 @@
     "geom:bbox":"114.21395,22.45629,114.21395,22.45629",
     "geom:latitude":22.45629,
     "geom:longitude":114.21395,
+    "gn:admin1_code":"NTP",
+    "gn:asciiname":"Sam Mun Tsai San Tsuen",
+    "gn:country_code":"HK",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670363,
+    "gn:latitude":22.45629,
+    "gn:longitude":114.21395,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"Sam Mun Tsai San Tsuen",
+    "gn:timezone":"Asia/Hong_Kong",
     "iso:country":"HK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85671843 (Tai Po), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670363: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670363"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028565,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795932565,
     "wof:name":"Sam Mun Tsai San Tsuen",
     "wof:parent_id":85671843,
     "wof:placetype":"locality",
