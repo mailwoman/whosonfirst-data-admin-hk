@@ -9,10 +9,28 @@
     "geom:bbox":"114.169474,22.32072,114.169474,22.32072",
     "geom:latitude":22.32072,
     "geom:longitude":114.169474,
+    "gn:population":62967,
     "iso:country":"HK",
     "lbl:bbox":"114.149474,22.30072,114.189474,22.34072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1819353: \"Mong Kok\t\u2026Argyle,MK,Mong Kok,Mong Kok Tsui,Mongkok,Wangjiao,wang jiao,\u65fa\u89d2\t22.31935\t114.17136\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1819353"
+        },
+        {
+            "citation":"GeoNames row 1819353: \"14886179\t1819353\twkdt\tQ1207691\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1819353"
+        },
+        {
+            "citation":"GeoNames row 1819353: \"62967\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/1819353"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +60,7 @@
     "qs:woe_adm0":24865698,
     "qs:woe_id":24702932,
     "src:geom":"quattroshapes",
+    "src:population":"geonames",
     "wof:belongsto":[
         102191569,
         85632483,
@@ -50,8 +69,10 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1819353,
         "gp:id":24702932,
-        "qs_pg:id":890635
+        "qs_pg:id":890635,
+        "wd:id":"Q1207691"
     },
     "wof:country":"HK",
     "wof:created":1459010034,
@@ -66,10 +87,12 @@
         }
     ],
     "wof:id":421200663,
-    "wof:lastmodified":1601423031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mong Kok",
     "wof:parent_id":85671791,
     "wof:placetype":"locality",
+    "wof:population":62967,
+    "wof:population_rank":8,
     "wof:repo":"whosonfirst-data-admin-hk",
     "wof:superseded_by":[],
     "wof:supersedes":[],

@@ -13,6 +13,13 @@
     "lbl:bbox":"114.141446,22.301812,114.181446,22.341812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1818721: \"Tai Kok Tsui\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1818721"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +57,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1818721,
         "gp:id":2165407,
         "qs_pg:id":215760
     },
@@ -66,7 +74,7 @@
         }
     ],
     "wof:id":421201919,
-    "wof:lastmodified":1601423054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tai Kok Tsui",
     "wof:parent_id":85671791,
     "wof:placetype":"locality",
